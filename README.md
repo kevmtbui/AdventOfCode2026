@@ -6,5 +6,5 @@ My solutions for [Advent of Code](https://adventofcode.com/) written in Python..
 | --- | --- | --- | --- |
 | 01 | Complete | Complete | Complete |
 | 02 | Complete | Complete | Complete |
-| 03 | Incomplete | Incomplete | Incomplete |
+| 03 | Complete | Incomplete | Incomplete |
 
