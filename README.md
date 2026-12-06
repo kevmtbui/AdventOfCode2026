@@ -8,5 +8,5 @@ My solutions for [Advent of Code](https://adventofcode.com/) written in Python..
 | 02 | 🟩 | 🟩 | 🟩 |
 | 03 | 🟩 | 🟩 | 🟩 |
 | 04 | 🟩 | 🟩 | 🟩 |
-| 05 | 🟥 | 🟥 | 🟥 |
+| 05 | 🟩 | 🟥 | 🟥 |
 
