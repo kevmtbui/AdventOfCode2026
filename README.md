@@ -7,5 +7,6 @@ My solutions for [Advent of Code](https://adventofcode.com/) written in Python..
 | 01 | 🟩 | 🟩 | 🟩 |
 | 02 | 🟩 | 🟩 | 🟩 |
 | 03 | 🟩 | 🟩 | 🟩 |
-| 04 | 🟥 | 🟥 | 🟥 |
+| 04 | 🟩 | 🟩 | 🟩 |
+| 05 | 🟥 | 🟥 | 🟥 |
 
