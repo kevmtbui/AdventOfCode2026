@@ -9,4 +9,6 @@ My solutions for [Advent of Code](https://adventofcode.com/) written in Python..
 | 03 | 🟩 | 🟩 | 🟩 |
 | 04 | 🟩 | 🟩 | 🟩 |
 | 05 | 🟩 | 🟩 | 🟩 |
+| 06 | 🟩 | 🟩 | 🟩 |
+| 07 | 🟩 | 🟥 | 🟥 |
 
