@@ -11,5 +11,5 @@ My solutions for [Advent of Code](https://adventofcode.com/) written in Python..
 | 05 | 🟩 | 🟩 | 🟩 |
 | 06 | 🟩 | 🟩 | 🟩 |
 | 07 | 🟩 | 🟩 | 🟩 |
-| 08 | 🟩 | 🟥 | 🟥 |
+| 08 | 🟩 | 🟩 | 🟩 |
 
